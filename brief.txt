@@ -1,0 +1,210 @@
+Brief del proyecto — Tienda online ficticia
+
+Nombre de la marca: Nakama Apparel
+Tagline: “Ropa que acompaña tus aventuras”
+Descripción corta (pitch):
+Nakama Apparel es una tienda online de ropa urbana inspirada en cultura pop y estilo retro. Venta de remeras, hoodies, gorras y accesorios. La propuesta es ofrecer diseños exclusivos, envío nacional e internacional, y una experiencia móvil fluida.
+
+Objetivo del negocio
+
+Vender online ropa propia (marca blanca) con catálogo inicial de 30 productos.
+
+Conseguir la primera 100 ventas y 1.000 visitas mensuales mediante SEO y redes.
+
+Convertir visitantes en compradores mediante fichas claras y proceso de compra simple.
+
+Público objetivo
+
+Edad: 16–35 años.
+
+Intereses: cultura pop, anime, streetwear, coleccionables.
+
+Ubicación: Latinoamérica con foco inicial en Argentina.
+
+Comportamiento: compra online en móvil, valora reviews y envío rápido.
+
+Alcance / Funcionalidades mínimas (MVP)
+
+Estas son las cosas que tiene que tener la web sí o sí:
+
+Frontend (lo que ve el usuario)
+
+Home (destacados, hero, colección, CTA).
+
+Catálogo / listados con filtros (por categoría, talla, color, precio).
+
+Página de producto con:
+
+Galería de imágenes (zoom), título, precio, talles, selector de cantidad, SKU, descripción, tabla de talles, reviews (básico).
+
+Botón “Agregar al carrito” y “Comprar ahora”.
+
+Carrito (ver/resumen/editar cantidades/eliminar).
+
+Checkout simple (nombre, dirección, email, método de envío, pago).
+
+Página “Gracias” / resumen de orden.
+
+Footer: contacto, políticas (envíos, devoluciones, privacidad), redes.
+
+Página “Sobre nosotros” y “Contacto”.
+
+Versión responsive, accesible y optimizada móvil.
+
+Backend / Comercio
+
+Opciones (elegir una):
+
+Usar Shopify (más simple, todo integrado).
+
+Opción económica: sitio estático + carrito con Snipcart o Stripe Checkout + funciones serverless para procesar órdenes.
+
+Gestión de inventario y productos via panel (CMS) — puede ser manual al principio (csv) o mediante un CMS simple (NetlifyCMS / Forestry).
+
+Pagos y envíos
+
+Integrar Stripe y PayPal (o MercadoPago si es para Argentina).
+
+Configuración de tarifas: envío estándar, exprés (tabla por zona o precio por pedido).
+
+Extras útiles (no obligatorios en MVP)
+
+Newsletter (Mailchimp/SendinBlue).
+
+Buscador con autocompletar.
+
+Filtros por color/talla.
+
+Opiniones de clientes.
+
+SEO básico y Google Analytics / GTM.
+
+PWA básico (habilitar “Agregar a inicio” en móvil).
+
+Requerimientos no funcionales
+
+Responsive (mobile-first).
+
+Buen rendimiento (scores Lighthouse aceptable).
+
+Accesibilidad básica (contraste, etiquetas alt, navegación por teclado).
+
+Seguridad en checkout (HTTPS obligatorio).
+
+Cumplir con políticas (T&C, política de privacidad).
+
+Contenido necesario (lo que tenés que traer)
+
+Logo (PNG/SVG).
+
+Paleta de colores y tipografías (si querés usar una fuente propia, subirla en /fuentes).
+
+Fotos de producto (mínimo 3 por producto: frontal, detalle, model). Formato webp/jpg optimizado.
+
+Textos: descripciones, talles, materiales, políticas, about, contacto.
+
+Precios y SKUs.
+
+Cuenta de Stripe/PayPal para pruebas.
+
+Propuesta de identidad visual rápida
+
+Colores: negro #000000, naranja acento #FF6A00, blanco #FFFFFF, gris suave #F5F5F5.
+
+Tipografías:
+
+Títulos: Anton o Bebas Neue (Google Fonts).
+
+Texto: Inter o Roboto.
+
+Estilo de fotos: fondo neutro (gris claro), luz natural, mockups en modelo + flat lay.
+
+Estructura / sitemap sugerido
+
+/ → Home
+
+/catalogo → listados
+
+/producto/:slug → ficha producto
+
+/carrito
+
+/checkout
+
+/gracias
+
+/sobre-nosotros
+
+/contacto
+
+/politicas (envío/devolución/privacidad)
+
+Entregables (qué te doy si yo fuera dev)
+
+Diseño responsive de la Home (HTML/CSS/JS + assets).
+
+Plantilla de ficha de producto lista para rellenar.
+
+Carrito funcional + checkout con Stripe demo.
+
+Panel de administración básico (o instrucciones para usar Shopify).
+
+Guía de despliegue y Readme con cómo actualizar productos.
+
+User stories (ejemplos)
+
+Como visitante quiero ver productos destacados en la home para decidir comprar.
+
+Como comprador quiero filtrar por talla y color para encontrar rápido.
+
+Como comprador quiero pagar con tarjeta y recibir confirmación por email.
+
+Como admin quiero agregar/editar productos y ver órdenes.
+
+Criterios de aceptación (para cerrar cada tarea)
+
+Home valida en móvil/desktop (no se desborda).
+
+Ficha de producto muestra imágenes, selector de talles y añade al carrito.
+
+Checkout acepta tarjeta en modo prueba y devuelve página de “Gracias” con número de orden.
+
+Links del footer funcionan y se ven en todas las resoluciones.
+
+Tecnologías recomendadas (según lo quieras simple / pro)
+
+Muy simple / rápido: Shopify (hosting + checkout + panel).
+
+Control y coste bajo: HTML + Bootstrap (vos ya lo manejás) + Snipcart/Stripe + Netlify/Vercel.
+
+Escalable: React/Next.js + Headless CMS (Contentful/Strapi) + Stripe + Vercel.
+
+Fases (sin tiempos, solo prioridades)
+
+Estructura base: index, catálogo, ficha, carrito (MVP).
+
+Integrar pagos y confirmación por email.
+
+Añadir CMS/inventario y SEO básico.
+
+Mejoras: newsletter, wishlist, reviews, optimización.
+
+Micro-copy / textos ejemplo
+
+CTA hero: “Ver colección 2025”
+
+Botón añadir: “Agregar al carrito”
+
+Checkout: “Pagar con tarjeta” / “Pagar con MercadoPago”
+
+Mensaje post-compra: “Gracias — tu pedido #1234 está en proceso”
+
+Qué te pido a vos (como cliente)
+
+Aprobá el nombre y paleta.
+
+Subí fotos y textos para los 30 productos (pueden ser provisionales).
+
+Creá cuentas de Stripe/MercadoPago si querés pruebas reales.
+
+Feedback rápido para iterar diseño.
